@@ -1,0 +1,2 @@
+ [[imgage.ext]]
+[[title|filename]]
