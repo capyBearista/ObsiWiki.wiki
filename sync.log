@@ -1,0 +1,13 @@
+[2025-08-03 13:01:51] [INFO] RUNNING POST-COMMIT...
+[2025-08-03 13:01:51] [INFO] Current branch: obsidian
+[2025-08-03 13:01:51] [INFO] Last commit message: test: logging, and update Wiki
+[2025-08-03 13:01:51] [INFO] On obsidian
+[2025-08-03 13:01:51] [INFO] Files in last commit: [WindowsPath('.gitignore'), WindowsPath('Home.md'), WindowsPath('Test Page 01.md'), WindowsPath('Test.md'), WindowsPath('birb.png'), WindowsPath('testing.md')]
+[2025-08-03 13:01:51] [INFO] Checked out to ob_to_gh branch.
+[2025-08-03 13:01:51] [INFO] Checked out files from obsidian: "Home.md" "Test Page 01.md" ".gitignore" "birb.png"
+[2025-08-03 13:01:51] [INFO] [[file name|link text]] --> [[link text|file-name]]
+[2025-08-03 13:01:51] [INFO] Page link conversion:  [[the header below|#Example-Header]]
+[2025-08-03 13:01:51] [INFO] Page link conversion:  [[the header on Test Page 01|Test-Page-01#Another-Header]]
+[2025-08-03 13:01:51] [INFO] [[#Some header in the page|some text]] --> [some text](#some-header-in-the-page)
+[2025-08-03 13:01:51] [INFO] ![[some image.png]] --> [[some image.png]]
+[2025-08-03 13:01:51] [INFO] Image link conversion:  [[birb.png]]

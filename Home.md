@@ -1,4 +1,12 @@
-Welcome to the obsidian_git_experiment wiki!
+Welcome to ObsiWiki's wiki!
 
- [[imgage.ext]]
-[[title|filename]]
+There should be an image of a birb below:
+ [[birb.png]]
+
+This should navigate to [[Test Page 01]].
+
+This should navigate to [[the header below|#Example-Header]]
+
+### Example Header
+
+This should navigate to [[the header on Test Page 01|Test-Page-01#Another-Header]]
