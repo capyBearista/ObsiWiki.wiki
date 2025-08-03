@@ -12,3 +12,4 @@ This should navigate to [[the header below|#Example-Header]] <-- CURRENTLY BROKE
 
 This should navigate to [[the header on Test Page 01|Test-Page-01#Another-Header]]
 Test: Basic logging
+Test: Error logging
