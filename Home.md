@@ -9,4 +9,4 @@ This should navigate to [[the header below|#Example-Header]]
 
 ### Example Header
 
-This should navigate to [[the header on Test Page 01|Test-Page-01#Another-Header]]
+This should navigate to [[the header on Test Page 01|Test-Page-01#Another-Header]]Test line ending fix
