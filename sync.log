@@ -11,3 +11,11 @@
 [2025-08-03 13:01:51] [INFO] [[#Some header in the page|some text]] --> [some text](#some-header-in-the-page)
 [2025-08-03 13:01:51] [INFO] ![[some image.png]] --> [[some image.png]]
 [2025-08-03 13:01:51] [INFO] Image link conversion:  [[birb.png]]
+[2025-08-03 13:09:54] [INFO] Checked out to ob_to_gh branch.
+[2025-08-03 13:09:54] [INFO] Checked out files from obsidian: "Home.md" "Test Page 01.md" ".gitignore" "birb.png"
+[2025-08-03 13:09:54] [INFO] [[file name|link text]] --> [[link text|file-name]]
+[2025-08-03 13:09:54] [INFO] Page link conversion:  [[the header below|#Example-Header]]
+[2025-08-03 13:09:54] [INFO] Page link conversion:  [[the header on Test Page 01|Test-Page-01#Another-Header]]
+[2025-08-03 13:09:54] [INFO] [[#Some header in the page|some text]] --> [some text](#some-header-in-the-page)
+[2025-08-03 13:09:54] [INFO] ![[some image.png]] --> [[some image.png]]
+[2025-08-03 13:09:54] [INFO] Image link conversion:  [[birb.png]]
